@@ -117,6 +117,7 @@ More projects, including Nume, Flux and the Tribit Labs site, are on [alexxmodel
 
 ## Writing
 
+- [The Cheapest AI Subscription Isn't Always the Cheapest Choice](https://alexxmodelo.dev/blog/cheapest-ai-subscription-isnt-always-cheapest) (December 18, 2026)
 - [AI Can Copy My Style. It Can't Design for Me.](https://alexxmodelo.dev/blog/ai-can-copy-my-style) (December 3, 2026)
 - [The Awkward Middle of AI-Driven Development](https://alexxmodelo.dev/blog/the-awkward-middle-of-ai-driven-development) (November 3, 2026)
 
